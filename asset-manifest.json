@@ -1,12 +1,11 @@
 {
   "files": {
     "main.css": "/youtubetomp3-app/static/css/main.d68f6134.css",
-    "main.js": "/youtubetomp3-app/static/js/main.d8ec38d6.js",
-    "static/js/658.56824a2e.chunk.js": "/youtubetomp3-app/static/js/658.56824a2e.chunk.js",
+    "main.js": "/youtubetomp3-app/static/js/main.55ca2840.js",
     "index.html": "/youtubetomp3-app/index.html"
   },
   "entrypoints": [
     "static/css/main.d68f6134.css",
-    "static/js/main.d8ec38d6.js"
+    "static/js/main.55ca2840.js"
   ]
 }
